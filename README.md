@@ -1,22 +1,21 @@
 ## Hi there 👋
-
 <div align="center">
 
-<img src="banner.gif" alt="Lone Wolf" width="600"/>
+<img src="banner.gif" alt="Lone Wolf" width="100%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2EF2B4&center=true&vCenter=true&width=600&lines=Namaste,+main+Lone+Wolf+hoon+%F0%9F%90%BA;Bug+Bounty+Hunter;Python+%26+Automation+Lover;Hamesha+kuch+naya+seekh+raha+hoon" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2EF2B4&center=true&vCenter=true&width=600&lines=Hello,+I'm+Lone+Wolf+%F0%9F%90%BA;Ethical+Hacker;Bug+Bounty+Hunter;Python+%26+Automation+Lover;Always+learning+something+new" alt="Typing SVG"/>
 
 </div>
 
 ---
 
-## 👨‍💻 Mere Baare Mein
+## 👨‍💻 About Me
 
-- 🔍 Bug bounty recon aur automation par kaam karta hoon
-- 🐍 Python mein tools banata hoon
-- 🌱 Roz kuch naya seekhna mera maksad hai
+- 🔍 I work on bug bounty recon and automation
+- 🐍 I build tools in Python
+- 🌱 My goal is to learn something new every day
 
 ## 🛠️ Tech Stack
 
