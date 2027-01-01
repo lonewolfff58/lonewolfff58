@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="banner.gif" alt="Lone Wolf" width="100%"/>
+<img src="banner.gif" alt="Lone Wolf" width="100%"/>![Uploading banner.gif…]()
+
 
 <br/>
 
