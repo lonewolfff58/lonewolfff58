@@ -1,4 +1,3 @@
-## Hi there 👋
 <div align="center">
 
 <img src="banner.gif" alt="Lone Wolf" width="100%"/>
@@ -32,11 +31,12 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=chartreuse-dark&hide_border=true" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=chartreuse-dark&hide_border=true" height="170"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=USERNAME&color=2ef2b4&style=flat-square&label=Profile+Views"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lonewolfff58&theme=github_dark" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lonewolfff58&theme=github_dark" height="170"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lonewolfff58&theme=github_dark" height="170"/>
+<img src="https://komarev.com/ghpvc/?username=lonewolfff58&color=2ef2b4&style=flat-square&label=Profile+Views"/>
 
 </div>
